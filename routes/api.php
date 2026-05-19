@@ -9,6 +9,7 @@ use App\Http\Controllers\Api\AuthController;
 // Rutes públiques - Auth
 Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
+Route::post('/login-google', [AuthController::class, 'loginGoogle']);
 
 // Rutes protegides - requereixen token
 Route::middleware('auth:sanctum')->group(function () {
